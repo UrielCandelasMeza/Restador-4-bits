@@ -1,0 +1,33 @@
+|Restador4bits
+A3 => D3_int.IN0
+A3 => Ps_int.IN1
+A3 => Ps_int.IN0
+A2 => D2_int.IN0
+A2 => P2.IN1
+A2 => P2.IN0
+A1 => D1_int.IN0
+A1 => P1.IN1
+A1 => P1.IN0
+A0 => D0_int.IN0
+A0 => P0.IN0
+B3 => D3_int.IN1
+B3 => Ps_int.IN1
+B3 => Ps_int.IN1
+B2 => D2_int.IN1
+B2 => P2.IN1
+B2 => P2.IN1
+B1 => D1_int.IN1
+B1 => P1.IN1
+B1 => P1.IN1
+B0 => D0_int.IN1
+B0 => P0.IN1
+Ps << Ps_int.DB_MAX_OUTPUT_PORT_TYPE
+D3 << D3_int.DB_MAX_OUTPUT_PORT_TYPE
+D2 << D2_int.DB_MAX_OUTPUT_PORT_TYPE
+D1 << D1_int.DB_MAX_OUTPUT_PORT_TYPE
+D0 << D0_int.DB_MAX_OUTPUT_PORT_TYPE
+N << Ps_int.DB_MAX_OUTPUT_PORT_TYPE
+I << I_int.DB_MAX_OUTPUT_PORT_TYPE
+M << M_int.DB_MAX_OUTPUT_PORT_TYPE
+
+

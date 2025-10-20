@@ -1,0 +1,26 @@
+library IEEE;
+use IEEE.std_logic_1164.all;
+
+entity Restador4bits is
+	port(
+		A3,A2,A1,A0: in std_logic;
+		B3,B2,B1,B0: in std_logic;
+		Ps,D3,D2,D1,D0: out std_logic
+	);
+end Restador4bits;
+
+architecture behavioral of Restador4bits is
+	signal P0,P1,P2: std_logic;
+	begin
+		D0<=A0 xor B0;
+		P0<=not A0 and B0;
+	
+		D1<=A1 xor B1 xor C0;
+		P1<=(B1 and P0) or (not A1 and P0) or (not A1 and B1);
+	
+		D2<=A2 xor B2 xor C1;
+		P2<=(B2 and P1) or (not A2 and P1) or (not A2 and B2);
+	
+		D3<=A3 xor B3 xor C2;
+		Ps<=(B3 and P2) or (not A3 and P2) or (not A3 and B3);
+end architecture behavioral;
